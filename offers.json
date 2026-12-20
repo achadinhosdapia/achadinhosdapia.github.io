@@ -3,6 +3,22 @@
  "nota": "Preços finais reconfirmados em 2026-12-20. Reconfirme no anúncio antes de reutilizar.",
  "ofertas": [
   {
+   "id": "saca-rolhas",
+   "nome": "Kit saca-rolhas elétrico 5 peças",
+   "desc": "Tira a rolha em segundos apertando o botão, sem esforço. Kit com cortador de alumínio, aerador e rolha a vácuo. Pilhas AA não incluídas.",
+   "preco": 39.99,
+   "precoDe": 99.0,
+   "nota": 4.9,
+   "avaliacoes": "1,1 mil avaliações",
+   "entrega": "26–28/dez",
+   "frete": "frete grátis com cupom",
+   "link": "https://s.shopee.com.br/6AnVpgErMA",
+   "img": "img/saca-rolhas.jpg",
+   "categoria": "cozinha",
+   "blog": null,
+   "cesta": false
+  },
+  {
    "id": "pote-dosador",
    "nome": "Pote hermético dosador 2,5L",
    "desc": "Despeja arroz e mantimentos direto no copo medidor, sem derramar.",
