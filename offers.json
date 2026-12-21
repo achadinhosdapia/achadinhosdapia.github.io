@@ -19,6 +19,22 @@
    "cesta": false
   },
   {
+   "id": "banquetas-fibra",
+   "nome": "Kit 3 banquetas de fibra p/ balcão",
+   "desc": "Junco sintético preto com encosto trançado e assento estofado. O kit da nossa maior venda.",
+   "preco": 284.21,
+   "precoDe": 351.95,
+   "nota": 4.8,
+   "avaliacoes": "2,5 mil avaliações",
+   "entrega": "28/dez–7/jan",
+   "frete": "frete R$ 45,86 (cupom em compras ≥ R$ 200)",
+   "link": "https://s.shopee.com.br/7VIv4UOUyr",
+   "img": "img/banquetas-fibra.jpg",
+   "categoria": "cozinha",
+   "blog": "https://achadinhosdapia.blogspot.com/2026/12/banquetas-fibra-cozinha-shopee-vale-pena.html",
+   "cesta": false
+  },
+  {
    "id": "pote-dosador",
    "nome": "Pote hermético dosador 2,5L",
    "desc": "Despeja arroz e mantimentos direto no copo medidor, sem derramar.",
