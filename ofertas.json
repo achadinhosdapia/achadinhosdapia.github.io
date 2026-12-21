@@ -6,11 +6,11 @@
   },
   {
    "pergunta": "Os preços desta página estão atualizados?",
-   "resposta": "Preço, total com cupom, nota e janela de entrega foram conferidos direto na Shopee em 19/12/2026. Como a Shopee muda preços, cupons e prazos a qualquer momento, reconfirme o total e a janela do seu CEP no anúncio antes de fechar o pedido. Nenhum item desta página tem entrega garantida antes do Natal."
+   "resposta": "Preço, total com cupom, nota e janela de entrega foram conferidos direto na Shopee em 21/12/2026. Como a Shopee muda preços, cupons e prazos a qualquer momento, reconfirme o total e a janela do seu CEP no anúncio antes de fechar o pedido. Nenhum item desta página tem entrega garantida antes do Natal."
   },
   {
    "pergunta": "Tem frete grátis na Shopee?",
-   "resposta": "Nos cards desta página o total já considera o cupom de frete grátis conferido em 19/12/2026, quando ele estava ativo — exceto o escorredor de pia, cujo frete grátis vale em compras a partir de R$ 80 (sozinho, o total é R$ 20,95). Ative o cupom no carrinho antes de pagar e confira o total final, porque cupons mudam."
+   "resposta": "Nos cards desta página o total já considera o cupom de frete grátis conferido em 21/12/2026, quando ele estava ativo — exceto o escorredor de pia, cujo frete grátis vale em compras a partir de R$ 80 (sozinho, o total é R$ 20,95). Ative o cupom no carrinho antes de pagar e confira o total final, porque cupons mudam."
   },
   {
    "pergunta": "Como funcionam os achadinhos da Achadinhos da Pia?",
@@ -28,8 +28,8 @@
  "ofertas": [
   {
    "alt": "Pote hermético dosador 2,5L com copo medidor da Shopee para organizar a despensa",
-   "avaliacoes": "54,9 mil avaliações",
-   "avaliacoes_num": 54900,
+   "avaliacoes": "55,1 mil avaliações",
+   "avaliacoes_num": 55100,
    "cta": "Quero esse preço",
    "descricao": "Despeja arroz e mantimentos direto no copo medidor, sem derramar.",
    "imagem": "img/pote-dosador.jpg",
@@ -41,7 +41,7 @@
    "preco_faixa": "relâmpago hoje até 23:59 — reconfirme no anúncio",
    "selo": "Utilidade nº 1",
    "total_final": "R$ 17,88 no total com cupom de frete grátis",
-   "entrega": "Entrega estimada 22/dez–2/jan · conferido 19/12",
+   "entrega": "Entrega estimada 26–30/dez · conferido 21/12",
    "blog": "https://achadinhosdapia.blogspot.com/2026/12/pote-dosador-25l-shopee-vale-pena.html",
    "blog_texto": "Review completo no blog"
   },
@@ -60,7 +60,7 @@
    "preco": 24.47,
    "selo": "Cesta V7",
    "total_final": "R$ 24,47 no total com cupom da loja + frete grátis",
-   "entrega": "Entrega estimada 22/dez–2/jan · conferido 19/12",
+   "entrega": "Entrega estimada 26–28/dez · conferido 21/12",
    "preco_faixa": "com cupom da loja — reconfirme no carrinho"
   },
   {
@@ -76,7 +76,7 @@
    "preco_de": 37.99,
    "selo": "Cesta V7",
    "total_final": "R$ 11,89 no total com cupom de frete grátis",
-   "entrega": "Entrega estimada 22–28/dez · conferido 19/12",
+   "entrega": "Entrega estimada 26–28/dez · conferido 21/12",
    "avaliacoes": "2 mil avaliações",
    "avaliacoes_num": 2000
   },
@@ -95,14 +95,14 @@
    "preco_de": 29.94,
    "selo": "Cesta V7",
    "total_final": "R$ 15,99 no total com cupom de frete grátis",
-   "entrega": "Entrega estimada 22–28/dez · conferido 19/12",
+   "entrega": "Entrega estimada 26–28/dez · conferido 21/12",
    "avaliacoes": "43,7 mil avaliações",
    "avaliacoes_num": 43700
   },
   {
    "alt": "Fatiador de legumes 16 em 1 da Shopee, utilidade de cozinha barata e prática",
-   "avaliacoes": "64,2 mil avaliações",
-   "avaliacoes_num": 64200,
+   "avaliacoes": "64,3 mil avaliações",
+   "avaliacoes_num": 64300,
    "blog": "https://achadinhosdapia.blogspot.com/2026/12/fatiador-16-em-1-da-shopee-vale-pena.html",
    "blog_texto": "Review completo no blog",
    "cta": "Quero esse preço",
@@ -114,9 +114,9 @@
    "preco": 39.99,
    "preco_de": 89.0,
    "selo": "Cozinha prática",
-   "preco_faixa": "Kit 6 por R$ 29,99 · preço conferido 19/12 — reconfirme",
+   "preco_faixa": "Kit 6 por R$ 29,99 em oferta relâmpago hoje · preço conferido 21/12 — reconfirme",
    "total_final": "R$ 39,99 no total (Kit16) com cupom de frete grátis",
-   "entrega": "Entrega estimada 22–28/dez · conferido 19/12"
+   "entrega": "Entrega estimada 26–28/dez · conferido 21/12"
   },
   {
    "alt": "Escorredor de pia retrátil ajustável da Shopee para louça e legumes",
@@ -131,16 +131,16 @@
    "preco_de": 50.0,
    "selo": "Cesta V7",
    "total_final": "A partir de R$ 20,95 no total sozinho (frete R$ 5,07) · frete grátis em compras a partir de R$ 80",
-   "entrega": "Entrega estimada 23–28/dez · conferido 19/12",
+   "entrega": "Entrega estimada 26–28/dez · conferido 21/12",
    "preco_prefixo": "a partir de",
-   "preco_faixa": "bege R$ 15,88 · outras cores até R$ 21,88",
+   "preco_faixa": "bege R$ 15,88 · cinza R$ 16,88 · outras variações até R$ 43,88",
    "avaliacoes": "6,7 mil avaliações",
    "avaliacoes_num": 6700
   },
   {
    "alt": "Mini umidificador de ar Egg USB barato da Shopee para quarto e escritório",
-   "avaliacoes": "203,7 mil avaliações",
-   "avaliacoes_num": 203700,
+   "avaliacoes": "203,9 mil avaliações",
+   "avaliacoes_num": 203900,
    "blog": "https://achadinhosdapia.blogspot.com/2026/12/umidificador-egg-da-shopee-vale-pena.html",
    "blog_texto": "Review completo no blog",
    "cta": "Quero esse preço",
@@ -149,17 +149,18 @@
    "link": "https://s.shopee.com.br/9AQxhpZBUS",
    "nome": "Mini umidificador Egg USB",
    "nota": "4,8",
-   "preco": 18.99,
-   "preco_de": 31.98,
+   "preco": 17.99,
+   "preco_de": 27.98,
    "preco_prefixo": "a partir de",
    "selo": "Menos de R$ 20",
-   "total_final": "A partir de R$ 18,99 no total com cupom de frete grátis",
-   "entrega": "Entrega estimada 22–28/dez · conferido 19/12"
+   "total_final": "A partir de R$ 17,99 no total com cupom de frete grátis",
+   "entrega": "Entrega estimada 26–28/dez · conferido 21/12",
+   "preco_faixa": "variações de R$ 17,99 a R$ 18,99 · conferido 21/12"
   },
   {
    "alt": "Vela aromática perfumada da Shopee, presente de Natal barato que parece caro",
-   "avaliacoes": "24,8 mil avaliações",
-   "avaliacoes_num": 24800,
+   "avaliacoes": "24,9 mil avaliações",
+   "avaliacoes_num": 24900,
    "blog": "https://achadinhosdapia.blogspot.com/2026/12/vela-aromatica-shopee-vale-pena.html",
    "blog_texto": "Review completo no blog",
    "cta": "Quero esse preço",
@@ -174,8 +175,8 @@
    "preco_prefixo": "a partir de",
    "selo": "Presente de Natal",
    "total_final": "R$ 26,80 no total com cupom de frete grátis (100g)",
-   "entrega": "Entrega estimada 22–28/dez · pode chegar depois do dia 25 · conferido 19/12"
+   "entrega": "Entrega estimada 26–29/dez · conferido 21/12"
   }
  ],
- "ultima_conferencia": "19/12/2026"
+ "ultima_conferencia": "21/12/2026"
 }
