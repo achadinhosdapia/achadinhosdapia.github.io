@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = "achadinhos-v8";
+const CACHE = "achadinhos-v9";
 const ARQUIVOS = ["/", "/index.html", "/style.css", "/app.js", "/offers.json", "/jogo.html", "/sobre.html", "/contato.html", "/politica-de-privacidade.html", "/termos-de-uso.html", "/img/logo.png", "/img/achadinho-mascote.jpg"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQUIVOS)).then(() => self.skipWaiting()));
